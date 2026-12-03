@@ -53,6 +53,12 @@ python -m ruff check .
 python -m pytest -v --junitxml=reports/junit.xml --cov=calculator --cov-report=term --cov-report=html:reports/coverage --cov-fail-under=80
 python build.py
 python -m http.server 8000 --directory dist
+
+--junitxml=reports/junit.xml	Генерує XML-звіт із результатами тестування.
+--cov=calculator	Вимірює покриття тестами модуля calculator.py.
+--cov-report=term	Виводить звіт про покриття в терміналі.
+--cov-report=html:reports/coverage	Генерує інтерактивний HTML-звіт про покриття.
+--cov-fail-under=80	Завершує команду з помилкою, якщо покриття менше ніж 80%.
 ```
 
 Очікувано: 5 успішних тестів, 100% покриття модуля calculator, HTML-сторінка за адресою http://localhost:8000. Для зупинки сервера натисніть Ctrl+C. Звіт покриття відкрийте з `reports/coverage/index.html`.
